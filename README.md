@@ -1,3 +1,8 @@
 # Simple login form
+This is a web application for managing users with role-based access control.
+It allows registration, login, and dashboard access based on roles.
 
-Done using PHP | MySQL
+## Features
+- User registration and login
+- Role-based access (admin, user)
+- Password hashing for security
