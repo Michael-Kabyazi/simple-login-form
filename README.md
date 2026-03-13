@@ -1,3 +1,3 @@
 # Simple login form
 
-Done using HTML, CSS and JavaScript
+Done using PHP | MySQL
